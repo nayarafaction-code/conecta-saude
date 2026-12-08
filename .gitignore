@@ -1,0 +1,7 @@
+# Configuração local (senha do banco)
+app/config.local.php
+
+# Sistema
+.DS_Store
+Thumbs.db
+*.log
